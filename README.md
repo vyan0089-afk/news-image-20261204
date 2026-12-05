@@ -24,6 +24,6 @@ front page: 36 dated stories, 14 drawn scenes, 13 regions, 6 continents.
 python3 main.py   # writes /output/entry.png
 ```
 
-The image is drawn by `draw.py` (PIL) in the build folder and committed
+The image is drawn by `draw.py` (PIL) in this repository and committed
 here as `entry.png`; `main.py` only copies it, so both runs produce
 identical bytes. MIT licensed.
